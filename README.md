@@ -28,7 +28,7 @@ HTML5 | CSS3 | JavaScript | Chart.js
 ![Transactions](Images/transactions.png)
 
 ### Budget Overview
-![Budget Overview](Images/budgetoverview.png)
+![Budget Overview](Images/budget%20overview.png)
 
 ### Analytics
 ![Analytics](Images/visuals.png)
