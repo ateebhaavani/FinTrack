@@ -19,5 +19,22 @@ HTML5 | CSS3 | JavaScript | Chart.js
 2. Open the project in VS Code.
 3. Run `index.html` using Live Server.
 
+## 📸 Project Screenshots
+
+### Dashboard
+![Dashboard](Images/dashboard.png)
+
+### Transactions
+![Transactions](Images/transactions.png)
+
+### Budget Overview
+![Budget Overview](Images/budgetoverview.png)
+
+### Analytics
+![Analytics](Images/visuals.png)
+
+
+   
+
 Author
 **Ateebha Avani**
